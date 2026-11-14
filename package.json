@@ -46,8 +46,7 @@
     "build": "tsdown",
     "lint": "eslint --fix .",
     "test": "vitest run",
-    "release": "changesets-local",
-    "release:check": "pnpm run build && pnpm run test"
+    "release": "changesets-local"
   },
   "peerDependencies": {
     "graphile-worker": ">=0.17.2",
